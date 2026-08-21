@@ -1,0 +1,50 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Dataset - do NOT upload
+IEMOCAP/
+iemocap/
+data/
+dataset/
+
+# Trained models - avoid large files
+*.pt
+*.pth
+*.h5
+*.keras
+*.ckpt
+
+# Generated files
+__pycache__/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+# Large numpy arrays and data files
+*.npy
+*.pkl
+*.csv
+features/
+sequences/
+
+models/

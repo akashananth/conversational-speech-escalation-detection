@@ -1,0 +1,59 @@
+LLM INTERPRETATION LAYER — EXAMPLE OUTPUTS
+============================================================
+
+EXAMPLE: True Positive
+----------------------------------------
+Conversation:    Ses04M_impro08
+Emotion sequence:neutral>neutral>neutral>frustrated>neutral>frustrated>frustrated>neutral>neutral>neutral
+Intensity:       0.6 → 1.2
+True label:      ESCALATING
+Predicted:       ESCALATING
+Confidence:      94%
+
+Generated explanation:
+Operator vocal patterns indicate escalating stress across this 10-turn window. Emotional intensity increased from 0.6/4 to 1.2/4, with stable pitch variability and rising perceived loudness (6.3 sone). The pattern [neutral → neutral → neutral → frustrated → neutral → frustrated → frustrated → neutral → neutral → neutral] is consistent with rising operational pressure. Supervisor awareness is recommended.
+
+============================================================
+
+EXAMPLE: True Negative
+----------------------------------------
+Conversation:    Ses04M_impro08
+Emotion sequence:frustrated>frustrated>frustrated>frustrated>frustrated>frustrated>frustrated>neutral>happy>happy
+Intensity:       3.0 → 2.0
+True label:      NOT ESCALATING
+Predicted:       NOT ESCALATING
+Confidence:      97%
+
+Generated explanation:
+Operator vocal patterns remain within normal bounds across this 10-turn window. Emotional intensity was stable (3.0/4 to 2.0/4), with stable pitch variability and falling loudness levels. No escalation risk detected at this time.
+
+============================================================
+
+EXAMPLE: False Positive
+----------------------------------------
+Conversation:    Ses05F_impro03
+Emotion sequence:happy>happy>happy>happy>happy>happy>happy>happy>happy>happy
+Intensity:       2.0 → 2.0
+True label:      NOT ESCALATING
+Predicted:       ESCALATING
+Confidence:      96%
+
+Generated explanation:
+Operator vocal patterns indicate escalating stress across this 10-turn window. Emotional intensity increased from 2.0/4 to 2.0/4, with stable pitch variability and falling perceived loudness (6.6 sone). The pattern [happy → happy → happy → happy → happy → happy → happy → happy → happy → happy] is consistent with rising operational pressure. Supervisor awareness is recommended.
+
+============================================================
+
+EXAMPLE: False Negative
+----------------------------------------
+Conversation:    Ses03M_script01_1
+Emotion sequence:frustrated>sad>neutral>neutral>angry>angry>angry>frustrated>neutral>sad
+Intensity:       1.6 → 2.4
+True label:      ESCALATING
+Predicted:       NOT ESCALATING
+Confidence:      51%
+
+Generated explanation:
+Operator vocal patterns remain within normal bounds across this 10-turn window. Emotional intensity was stable (1.6/4 to 2.4/4), with rising pitch variability and rising loudness levels. No escalation risk detected at this time.
+
+============================================================
+

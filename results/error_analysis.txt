@@ -1,0 +1,15 @@
+
+ERROR ANALYSIS — THESIS-READY PARAGRAPH
+=========================================
+Error analysis of the Transformer model reveals that false negatives (missed
+escalations) account for 373 of 6022 predictions (6.2%), while
+false positives (false alarms) account for 1622 (26.9%). The highest error rate was observed for sequences dominated by 'angry', whereas the lowest error rate occurred for 'frustrated'.
+emotion categories, where the boundary between escalating and non-escalating patterns
+is most ambiguous. Sequences transitioning between neutral and frustrated emotions
+were particularly prone to false negatives, as the intensity gradient was gradual
+rather than abrupt. False positives were most common in sustained high-intensity
+sequences (e.g., frustrated throughout) where the model incorrectly inferred
+escalation from elevated but stable vocal patterns. The model demonstrated
+high-confidence errors (probability > 0.70) in 919 cases
+(15.3%), suggesting that threshold calibration
+may offer scope for improvement in future work.

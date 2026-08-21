@@ -1,0 +1,14 @@
+
+STATISTICAL SIGNIFICANCE — THESIS-READY PARAGRAPH
+====================================================
+The Transformer model achieved a mean F1 score of 0.5763 (SD = 0.0320)
+compared to the BiLSTM baseline of 0.5653 (SD = 0.0369),
+representing a mean improvement of 0.0110 across five folds.
+A paired t-test on fold-level F1 scores yielded t(4) = 2.915,
+p = 0.0435, indicating a statistically significant difference (p < 0.05).
+
+For AUC, the Transformer achieved 0.7764 (SD = 0.0055) versus
+0.7603 (SD = 0.0178) for BiLSTM, t(4) = 2.111,
+p = 0.1024. The Transformer also demonstrated 3.3x lower
+cross-fold AUC variance, suggesting more stable generalisation across conversation groups.
+Effect size was small (Cohen's d = 0.318).
